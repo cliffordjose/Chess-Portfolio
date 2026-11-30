@@ -1,5 +1,35 @@
 [
   {
+    "id": "SnQWXLLC",
+    "white": "clifford10",
+    "black": "Miguelohi79",
+    "result": "0-1",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Sicilian Defense: Smith-Morra Gambit",
+    "date": "2026-11-30",
+    "moves": 26,
+    "pgn": "1. e4 c5 2. d4 cxd4 3. Qxd4 Nc6 4. Qc3 d6 5. Bb5 Bd7 6. Bxc6 Bxc6 7. Be3 Rc8 8. Qa3 Nf6 9. Qxa7 g6 10. Bb6 Qd7 11. Nc3 Bg7 12. f3 O-O 13. Nge2 Ra8 14. Qxa8 Rxa8 15. Nd5 Bxd5 16. exd5 Nxd5 17. Bd4 Rc8 0-1"
+  },
+  {
+    "id": "4Df7Zkta",
+    "white": "m1foo",
+    "black": "clifford10",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Zukertort Opening: Tennison Gambit",
+    "date": "2026-11-30",
+    "moves": 73,
+    "pgn": "1. e4 d5 2. Nf3 dxe4 3. Ng5 Qd5 4. d3 exd3 5. Nc3 Qe5+ 6. Nge4 Bf5 7. Bxd3 Bxe4 8. Bxe4 e6 9. O-O Bb4 10. Bxb7 Bxc3 11. bxc3 Qxc3 12. Bd2 Qb2 13. Bxa8 c6 14. c3 Nf6 15. Qe2 O-O 16. Rfb1 Qc2 17. Rc1 Qe4 18. Qxe4 Nxe4 19. Be3 f5 20. Rd1 Nxc3 21. Rd6 Ne2+ 22. Kf1 Nc3 23. Bxc6 Nxc6 24. Rxc6 Ne4 25. Rxe6 Rd8 26. f3 Nc3 27. Bxa7 g6 28. Bb6 Rd2 29. Ba5 Rd3 30. Bxc3 Rxc3 31. Re7 Rc2 32. Rb1 Rc8 33. Rc7 Rxc7 34. Rb8+ Kg7 35. a4 Rc1+ 36. Kf2 Rc2+ 37. Kg3 Ra2 38. Ra8 Kh6 39. Kf4 g5+ 40. Kxf5 Rxg2 41. Ra6+ Kh5 42. h3 Rg3 43. a5 Rxf3+ 44. Ke6 Rxh3 45. Rd6 Ra3 46. a6 g4 47. Rd5+ Kh4 48. Rf5 Rxa6+ 49. Ke5 1-0"
+  },
+  {
     "id": "JLfcG41L",
     "white": "clifford10",
     "black": "omerss3",
@@ -268,35 +298,5 @@
     "date": "2026-10-26",
     "moves": 92,
     "pgn": "1. d4 d5 2. Nf3 e5 3. g3 exd4 4. Nxd4 Nc6 5. Bg2 Nxd4 6. Qxd4 c6 7. O-O Be6 8. Nc3 Bc5 9. Qe3 f6 10. Bh3 Bxe3 11. fxe3 Bxh3 12. Rf3 Bg4 13. Rf4 Be6 14. e4 dxe4 15. Rxe4 Kf7 16. b4 Nh6 17. Na4 Qd7 18. Bf4 c5 19. bxc5 Qxa4 20. Rxa4 b6 21. cxb6 axb6 22. Rxa8 Rxa8 23. Rb1 Ra6 24. a4 Bd7 25. c4 g5 26. Be3 f5 27. Rxb6 Rxb6 28. Bxb6 Bxa4 29. c5 Ke6 30. c6 Bxc6 31. Kf2 Ng4+ 32. Kg1 f4 33. gxf4 gxf4 34. h3 Ne3 35. Bxe3 fxe3 36. Kf1 Kf5 37. Kg1 Kf4 38. Kh2 Bd7 39. h4 Kg4 40. Kg2 Bc6+ 41. Kf1 Kxh4 42. Kg1 Kg4 43. Kh2 Kf4 44. Kh3 Ke4 45. Kg3 Kd4 46. Kf4 Bg2 47. Kg3 Bf1 48. Kf3 Kc3 49. Kxe3 Kc4 50. Kf3 Kd5 51. Kg4 Ke5 52. Kh5 Bxe2+ 53. Kh6 Bd3 54. Kg7 Kf5 55. Kh6 Ke6 56. Kg7 Ke5 57. Kh6 Kf4 58. Kg7 h5 59. Kh6 Be2 60. Kg6 h4 61. Kh6 h3 0-1"
-  },
-  {
-    "id": "iR4FDpRd",
-    "white": "clifford10",
-    "black": "rameshsreddy",
-    "result": "1-0",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Englund Gambit Declined: Reversed French",
-    "date": "2026-10-26",
-    "moves": 54,
-    "pgn": "1. e3 e5 2. d4 e4 3. Nc3 d5 4. Bb5+ c6 5. Bxc6+ Nxc6 6. Na4 Nf6 7. f3 Be7 8. fxe4 Nxe4 9. Qf3 O-O 10. Ne2 Nf6 11. Nf4 Bg4 12. Qg3 Qd7 13. h3 Ne4 14. Qh2 Bh4+ 15. g3 Bxg3+ 16. Qxg3 Nxg3 17. hxg4 Qxg4 18. Rg1 Qh3 19. Nxh3 Nf5 20. Ng5 Rae8 21. Rf1 Nxe3 22. Bxe3 Rxe3+ 23. Kd2 Rg3 24. Nf3 Rg2+ 25. Kd3 Nb4+ 26. Kc3 Nxc2 27. Rab1 Ne3 28. Rfe1 Nf5 29. Re5 Rc8+ 30. Kb3 Nd6 31. Rxd5 b5 32. Nc3 Ne8 33. Rxb5 Nf6 34. Rc1 Rg3 35. Ne5 g6 36. a4 1-0"
-  },
-  {
-    "id": "TjOsRbRo",
-    "white": "clifford10",
-    "black": "Haaw-Haw",
-    "result": "0-1",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "French Defense: King's Indian Attack",
-    "date": "2026-10-26",
-    "moves": 62,
-    "pgn": "1. e4 e6 2. d3 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Bg5 Be7 6. Bxf6 Bxf6 7. Nc5 Bxb2 8. Rb1 Bc3+ 9. Ke2 b6 10. Ne4 Qd4 11. Nf3 Qd8 12. Nxc3 O-O 13. Ne5 Re8 14. Nc6 Nxc6 15. Ke1 Bb7 16. Be2 Qd4 17. Qd2 Rad8 18. Bf3 e5 19. Nb5 Qf4 20. Qxf4 exf4+ 21. Kd2 Rd7 22. Nxa7 Nxa7 23. Bxb7 Rde7 24. Bc6 Re2+ 25. Kc3 Nxc6 26. Rhf1 h6 27. Rb4 Nxb4 28. Kxb4 Rxc2 29. Kb3 Ree2 30. g3 Rxa2 31. gxf4 Rxf2 32. Rxf2 Rxf2 33. Kc4 Rxf4+ 34. d4 Rf2 35. Kd5 Rxh2 36. Kc6 Rc2+ 37. Kd5 h5 38. Ke4 g6 39. d5 h4 40. Kf4 h3 41. Kg3 h2 0-1"
   }
 ]
