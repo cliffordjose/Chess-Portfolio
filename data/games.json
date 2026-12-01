@@ -1,5 +1,35 @@
 [
   {
+    "id": "M185rFa9",
+    "white": "DannyDanger79",
+    "black": "clifford10",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Scandinavian Defense: Mieses-Kotroc Variation",
+    "date": "2026-12-01",
+    "moves": 43,
+    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qe5+ 4. Nge2 Bg4 5. d4 Qd6 6. Be3 Qc6 7. Qd3 Bxe2 8. Bxe2 Qxg2 9. O-O-O e6 10. d5 Bb4 11. dxe6 Bxc3 12. Qxc3 fxe6 13. Qxc7 Na6 14. Bb5+ Kf8 15. Qd6+ Ne7 16. Qxe6 Qf3 17. Rhe1 Nc7 18. Qd7 Nxb5 19. Qxb5 Rb8 20. Bc5 Qf4+ 21. Kb1 Kf7 22. Rxe7+ Kg6 23. Re6+ Kh5 24. Be3+ Qg5 25. Bxg5 Kg4 26. Qc4+ Kh3 27. Re3+ Kg2 28. Qg4+ Kxf2 29. Qe2# 1-0"
+  },
+  {
+    "id": "vRWmiODj",
+    "white": "clifford10",
+    "black": "conghung412",
+    "result": "0-1",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Center Game: Normal Variation",
+    "date": "2026-12-01",
+    "moves": 27,
+    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qd1 d6 5. Nc3 Be7 6. Nf3 Nf6 7. Qe2 Bg4 8. Be3 O-O 9. Qd2 h6 10. h3 Bxf3 11. gxf3 Re8 12. Bxh6 gxh6 13. Qxh6 Bf8 14. Qg5+ Bg7 15. Bc4 Nd4 16. Qe3 Nxc2+ 17. Kd2 Nxe3 18. Kxe3 0-1"
+  },
+  {
     "id": "SnQWXLLC",
     "white": "clifford10",
     "black": "Miguelohi79",
@@ -268,35 +298,5 @@
     "date": "2026-10-26",
     "moves": 27,
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qe6+ 4. Be2 Qc6 5. f3 Qg6 6. g4 Bd7 7. Bd3 Qe6+ 8. Nce2 Qc6 9. c3 Bxg4 10. Be4 Qe6 11. Qc2 Bh5 12. Nh3 c6 13. Nhf4 Qh6 14. d3 e5 15. Nxh5 Qxh5 16. Ng3 Qh3 17. Be3 Qg2 18. Qxg2 1-0"
-  },
-  {
-    "id": "81p1uyHD",
-    "white": "clifford10",
-    "black": "vasily44",
-    "result": "0-1",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Nimzowitsch Defense: Scandinavian Variation, Exchange Variation, Marshall Gambit",
-    "date": "2026-10-26",
-    "moves": 87,
-    "pgn": "1. e4 Nc6 2. d4 d5 3. exd5 Qxd5 4. Nc3 Qxd4 5. Qxd4 Nxd4 6. Bd3 Bf5 7. Bxf5 Nxf5 8. Nf3 e6 9. Be3 Bb4 10. Bd4 Bxc3+ 11. Bxc3 O-O-O 12. O-O Nf6 13. h3 Ne4 14. g4 Nxc3 15. gxf5 Na4 16. b3 Nc5 17. fxe6 Nxe6 18. Ne5 Rhf8 19. Kh2 f6 20. Ng4 f5 21. Ne5 Rd5 22. Nc4 b5 23. Ne3 Rd2 24. c4 f4 25. Ng2 f3 26. Ne1 bxc4 27. Rc1 cxb3 28. axb3 Nd4 29. Kg3 Ne2+ 30. Kg4 Nxc1 31. Nxf3 Rd3 32. Rxc1 Rdxf3 33. Ra1 Kb7 34. Re1 Rxb3 35. Re7 Rg8 36. f4 Rb4 37. h4 a5 38. Re5 a4 39. Re3 Rb3 40. Re2 a3 41. Ra2 Rd8 42. Kg5 Rd6 43. f5 g6 44. fxg6 Rxg6+ 45. Kf5 Rh6 46. Kg5 Rg6+ 47. Kh5 c5 48. Re2 Rh3 49. Re7+ Kb6 50. Rxh7 Rc6 51. Re7 c4 52. Re2 c3 53. Ra2 c2 54. Ra1 c1=Q 55. Rxc1 Rxc1 56. Kg4 Rch1 57. Kh5 Rxh4+ 58. Kg5 R4h2 0-1"
-  },
-  {
-    "id": "vfAnKj8z",
-    "white": "Fingolfin91",
-    "black": "clifford10",
-    "result": "0-1",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Queen's Pawn Game: Zukertort Variation",
-    "date": "2026-10-26",
-    "moves": 92,
-    "pgn": "1. d4 d5 2. Nf3 e5 3. g3 exd4 4. Nxd4 Nc6 5. Bg2 Nxd4 6. Qxd4 c6 7. O-O Be6 8. Nc3 Bc5 9. Qe3 f6 10. Bh3 Bxe3 11. fxe3 Bxh3 12. Rf3 Bg4 13. Rf4 Be6 14. e4 dxe4 15. Rxe4 Kf7 16. b4 Nh6 17. Na4 Qd7 18. Bf4 c5 19. bxc5 Qxa4 20. Rxa4 b6 21. cxb6 axb6 22. Rxa8 Rxa8 23. Rb1 Ra6 24. a4 Bd7 25. c4 g5 26. Be3 f5 27. Rxb6 Rxb6 28. Bxb6 Bxa4 29. c5 Ke6 30. c6 Bxc6 31. Kf2 Ng4+ 32. Kg1 f4 33. gxf4 gxf4 34. h3 Ne3 35. Bxe3 fxe3 36. Kf1 Kf5 37. Kg1 Kf4 38. Kh2 Bd7 39. h4 Kg4 40. Kg2 Bc6+ 41. Kf1 Kxh4 42. Kg1 Kg4 43. Kh2 Kf4 44. Kh3 Ke4 45. Kg3 Kd4 46. Kf4 Bg2 47. Kg3 Bf1 48. Kf3 Kc3 49. Kxe3 Kc4 50. Kf3 Kd5 51. Kg4 Ke5 52. Kh5 Bxe2+ 53. Kh6 Bd3 54. Kg7 Kf5 55. Kh6 Ke6 56. Kg7 Ke5 57. Kh6 Kf4 58. Kg7 h5 59. Kh6 Be2 60. Kg6 h4 61. Kh6 h3 0-1"
   }
 ]
