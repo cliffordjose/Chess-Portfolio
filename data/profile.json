@@ -10,16 +10,16 @@
   "chessdotcom": "",
   "ratings": {
     "rapid": 1451,
-    "blitz": 1062,
+    "blitz": 1067,
     "bullet": 960,
     "classical": 1429
   },
   "stats": {
-    "gamesPlayed": 1245,
-    "wins": 572,
-    "losses": 623,
+    "gamesPlayed": 1248,
+    "wins": 574,
+    "losses": 624,
     "draws": 50,
-    "winRate": 45.9,
+    "winRate": 46.0,
     "avgAccuracy": 61.0,
     "longestWinStreak": 5,
     "currentStreak": 1,
@@ -87,8 +87,8 @@
   "openings": [
     {
       "name": "Scandinavian Defense: Mieses-Kotroc Variation",
-      "games": 8,
-      "wins": 4,
+      "games": 7,
+      "wins": 3,
       "draws": 0,
       "losses": 4,
       "color": "#769656"
@@ -134,11 +134,11 @@
       "color": "#e67e22"
     },
     {
-      "name": "French Defense: Normal Variation",
+      "name": "Center Game",
       "games": 2,
-      "wins": 0,
+      "wins": 2,
       "draws": 0,
-      "losses": 2,
+      "losses": 0,
       "color": "#1abc9c"
     }
   ],

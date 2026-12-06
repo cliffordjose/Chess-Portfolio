@@ -1,5 +1,50 @@
 [
   {
+    "id": "ujljMYec",
+    "white": "clifford10",
+    "black": "leleuu123",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Scandinavian Defense: Gubinsky-Melts Defense",
+    "date": "2026-12-05",
+    "moves": 42,
+    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 e5 5. Nf3 e4 6. Nxe4 Qe6 7. Be2 f5 8. Nc5 Bxc5 9. dxc5 b6 10. Ng5 Qg6 11. cxb6 axb6 12. Bf4 c5 13. Bf3 Ra4 14. b3 Rxf4 15. Qe2+ Ne7 16. Qb5+ Nbc6 17. Bxc6+ Nxc6 18. g3 Qxg5 19. gxf4 Qxf4 20. Qxc6+ Bd7 21. Qa8+ Ke7 22. Qxh8 Qe4+ 23. Kf1 Qxh1+ 24. Ke2 Qxa1 25. Qxg7+ Kd6 26. Qxa1 f4 27. Qf6+ Be6 28. Qxf4+ Kc6 1-0"
+  },
+  {
+    "id": "uA5eSP5j",
+    "white": "clifford10",
+    "black": "farmerscott",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Rat Defense: Antal Defense",
+    "date": "2026-12-05",
+    "moves": 9,
+    "pgn": "1. e4 d6 2. d4 Nd7 3. Nc3 Ngf6 4. e5 dxe5 5. dxe5 Nxe5 6. Qxd8+ 1-0"
+  },
+  {
+    "id": "9oXjoB3V",
+    "white": "yusufylmzz",
+    "black": "clifford10",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Englund Gambit: Hartlaub-Charlick Gambit",
+    "date": "2026-12-05",
+    "moves": 21,
+    "pgn": "1. d4 e5 2. dxe5 d6 3. Nf3 dxe5 4. Nbd2 Qd5 5. g3 e4 6. Nh4 e3 7. Bg2 Qa5 8. fxe3 Qc5 9. O-O Qxe3+ 10. Kh1 Bg4 11. Nf5 Bxf5 12. Rxf5 Qf2 13. Rxf2 Be7 14. Bxb7 1-0"
+  },
+  {
     "id": "M185rFa9",
     "white": "DannyDanger79",
     "black": "clifford10",
@@ -253,50 +298,5 @@
     "date": "2026-10-27",
     "moves": 10,
     "pgn": "1. e4 e5 2. d4 Qf6 3. dxe5 Qxe5 4. Nc3 Bb4 5. Bd2 Bxc3 6. Bxc3 Qd6 7. Bxg7 1-0"
-  },
-  {
-    "id": "WQnwaYIe",
-    "white": "clifford10",
-    "black": "jchrislat",
-    "result": "0-1",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Owen Defense",
-    "date": "2026-10-26",
-    "moves": 39,
-    "pgn": "1. e4 b6 2. d4 Bb7 3. Bd3 Nf6 4. Qf3 d5 5. Bg5 dxe4 6. Bxe4 Bxe4 7. Qc3 e6 8. f3 Bd5 9. Bxf6 Qxf6 10. Ne2 Qh4+ 11. g3 Qh3 12. Ng1 Qg2 13. Nd2 Qxh1 14. Ke2 Qxh2+ 15. Kd3 Qxg3 16. Rf1 Qg6+ 17. Ke2 Bd6 18. Qe3 Nc6 19. c4 Qc2 20. cxd5 Ne5 21. dxe6 f6 22. dxe5 Bxe5 23. Nh3 Ke7 24. f4 Bd6 25. f5 Rhd8 26. Qg3 Bxg3 0-1"
-  },
-  {
-    "id": "jAsnrzL0",
-    "white": "Arkukuku",
-    "black": "clifford10",
-    "result": "0-1",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Scandinavian Defense",
-    "date": "2026-10-26",
-    "moves": 50,
-    "pgn": "1. e4 d5 2. f3 dxe4 3. fxe4 Nf6 4. Nc3 Bg4 5. Be2 Nxe4 6. Nxe4 Bxe2 7. Qxe2 Qd5 8. Nf3 f5 9. d3 fxe4 10. dxe4 Qd6 11. O-O Qc5+ 12. Be3 Qb5 13. Ng5 Qxe2 14. Rf3 h6 15. Ne6 Nc6 16. Nxc7+ Kd7 17. Nxa8 e6 18. h4 Qxc2 19. Rc1 Qxe4 20. Rd1+ Kc8 21. Bf4 Bc5+ 22. Kh2 Rf8 23. Rdf1 g5 24. hxg5 hxg5 25. Nc7 Rh8+ 26. Kg3 gxf4+ 27. Kg4 Rg8+ 28. Kh3 Qf5+ 29. Kh2 Qh5+ 30. Rh3 Qf5 31. g3 Qd3 32. Nxe6 Qxf1 33. Nxf4 Qg1# 0-1"
-  },
-  {
-    "id": "kAjtBL1s",
-    "white": "KF20_20",
-    "black": "clifford10",
-    "result": "1-0",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Scandinavian Defense: Mieses-Kotroc Variation",
-    "date": "2026-10-26",
-    "moves": 27,
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qe6+ 4. Be2 Qc6 5. f3 Qg6 6. g4 Bd7 7. Bd3 Qe6+ 8. Nce2 Qc6 9. c3 Bxg4 10. Be4 Qe6 11. Qc2 Bh5 12. Nh3 c6 13. Nhf4 Qh6 14. d3 e5 15. Nxh5 Qxh5 16. Ng3 Qh3 17. Be3 Qg2 18. Qxg2 1-0"
   }
 ]
