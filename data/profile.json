@@ -10,19 +10,19 @@
   "chessdotcom": "",
   "ratings": {
     "rapid": 1451,
-    "blitz": 1067,
+    "blitz": 1077,
     "bullet": 960,
     "classical": 1429
   },
   "stats": {
-    "gamesPlayed": 1248,
-    "wins": 574,
+    "gamesPlayed": 1249,
+    "wins": 575,
     "losses": 624,
     "draws": 50,
     "winRate": 46.0,
     "avgAccuracy": 61.0,
     "longestWinStreak": 5,
-    "currentStreak": 1,
+    "currentStreak": 0,
     "bestRating": 1451,
     "titledPlayerBeaten": false
   },
@@ -87,8 +87,8 @@
   "openings": [
     {
       "name": "Scandinavian Defense: Mieses-Kotroc Variation",
-      "games": 7,
-      "wins": 3,
+      "games": 6,
+      "wins": 2,
       "draws": 0,
       "losses": 4,
       "color": "#769656"
@@ -110,7 +110,7 @@
       "color": "#4a90d9"
     },
     {
-      "name": "Center Game: Normal Variation",
+      "name": "Zukertort Opening: Tennison Gambit",
       "games": 3,
       "wins": 1,
       "draws": 0,
@@ -118,9 +118,9 @@
       "color": "#d94a4a"
     },
     {
-      "name": "Zukertort Opening: Tennison Gambit",
-      "games": 2,
-      "wins": 0,
+      "name": "Center Game: Normal Variation",
+      "games": 3,
+      "wins": 1,
       "draws": 0,
       "losses": 2,
       "color": "#9b59b6"

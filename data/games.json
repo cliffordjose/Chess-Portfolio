@@ -1,5 +1,20 @@
 [
   {
+    "id": "y2QmxKAh",
+    "white": "mihonik",
+    "black": "clifford10",
+    "result": "0-1",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Zukertort Opening: Tennison Gambit",
+    "date": "2026-12-11",
+    "moves": 39,
+    "pgn": "1. e4 d5 2. Nf3 dxe4 3. Nh4 Nf6 4. d3 exd3 5. Bxd3 Qd4 6. Be3 Qxh4 7. Nc3 Bg4 8. Be2 Bxe2 9. Qxe2 Qb4 10. O-O-O Nc6 11. Nd5 Nxd5 12. Rxd5 e6 13. Rd4 Qa5 14. Bd2 Nxd4 15. Qg4 Qxa2 16. Kd1 Qa1+ 17. Bc1 Qb1 18. Qxd4 c5 19. Qa4+ Ke7 20. Qb5 Rd8+ 21. Ke2 Qxc2+ 22. Kf3 Rd3+ 23. Kg4 Qe2+ 24. f3 Qxg2+ 25. Kf4 Qxf3+ 26. Ke5 f6# 0-1"
+  },
+  {
     "id": "ujljMYec",
     "white": "clifford10",
     "black": "leleuu123",
@@ -283,20 +298,5 @@
     "date": "2026-10-27",
     "moves": 21,
     "pgn": "1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bd6 5. Nf3 Nc6 6. Bb5 Bd7 7. Bxc6 Bxc6 8. O-O Bxe4 9. Nd2 Bf5 10. g4 Qh4 11. Nf3 Qxg4+ 12. Kh1 Be4 13. Rg1 Bxf3+ 14. Rg2 Qxg2# 0-1"
-  },
-  {
-    "id": "he6IpQTg",
-    "white": "clifford10",
-    "black": "jorgeprezioso",
-    "result": "1-0",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Center Game",
-    "date": "2026-10-27",
-    "moves": 10,
-    "pgn": "1. e4 e5 2. d4 Qf6 3. dxe5 Qxe5 4. Nc3 Bb4 5. Bd2 Bxc3 6. Bxc3 Qd6 7. Bxg7 1-0"
   }
 ]
