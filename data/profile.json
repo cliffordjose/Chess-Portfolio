@@ -10,14 +10,14 @@
   "chessdotcom": "",
   "ratings": {
     "rapid": 1451,
-    "blitz": 1077,
+    "blitz": 1076,
     "bullet": 960,
     "classical": 1429
   },
   "stats": {
-    "gamesPlayed": 1249,
-    "wins": 575,
-    "losses": 624,
+    "gamesPlayed": 1251,
+    "wins": 576,
+    "losses": 625,
     "draws": 50,
     "winRate": 46.0,
     "avgAccuracy": 61.0,
@@ -126,7 +126,7 @@
       "color": "#9b59b6"
     },
     {
-      "name": "Queen's Pawn Game",
+      "name": "French Defense: Normal Variation",
       "games": 2,
       "wins": 0,
       "draws": 0,
@@ -134,11 +134,11 @@
       "color": "#e67e22"
     },
     {
-      "name": "Center Game",
+      "name": "Queen's Pawn Game",
       "games": 2,
-      "wins": 2,
+      "wins": 0,
       "draws": 0,
-      "losses": 0,
+      "losses": 2,
       "color": "#1abc9c"
     }
   ],
