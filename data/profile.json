@@ -10,16 +10,16 @@
   "chessdotcom": "",
   "ratings": {
     "rapid": 1451,
-    "blitz": 1076,
+    "blitz": 1093,
     "bullet": 960,
     "classical": 1429
   },
   "stats": {
-    "gamesPlayed": 1251,
-    "wins": 576,
-    "losses": 625,
+    "gamesPlayed": 1255,
+    "wins": 579,
+    "losses": 626,
     "draws": 50,
-    "winRate": 46.0,
+    "winRate": 46.1,
     "avgAccuracy": 61.0,
     "longestWinStreak": 5,
     "currentStreak": 0,
@@ -87,8 +87,8 @@
   "openings": [
     {
       "name": "Scandinavian Defense: Mieses-Kotroc Variation",
-      "games": 6,
-      "wins": 2,
+      "games": 5,
+      "wins": 1,
       "draws": 0,
       "losses": 4,
       "color": "#769656"
@@ -102,7 +102,7 @@
       "color": "#c9a227"
     },
     {
-      "name": "King's Pawn Game: Leonardis Variation",
+      "name": "Center Game: Normal Variation",
       "games": 4,
       "wins": 1,
       "draws": 0,
@@ -118,11 +118,11 @@
       "color": "#d94a4a"
     },
     {
-      "name": "Center Game: Normal Variation",
-      "games": 3,
-      "wins": 1,
+      "name": "Nimzowitsch Defense: Kennedy Variation",
+      "games": 2,
+      "wins": 2,
       "draws": 0,
-      "losses": 2,
+      "losses": 0,
       "color": "#9b59b6"
     },
     {
