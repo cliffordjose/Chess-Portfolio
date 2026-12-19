@@ -10,16 +10,16 @@
   "chessdotcom": "",
   "ratings": {
     "rapid": 1451,
-    "blitz": 1093,
+    "blitz": 1099,
     "bullet": 960,
     "classical": 1429
   },
   "stats": {
-    "gamesPlayed": 1255,
-    "wins": 579,
+    "gamesPlayed": 1256,
+    "wins": 580,
     "losses": 626,
     "draws": 50,
-    "winRate": 46.1,
+    "winRate": 46.2,
     "avgAccuracy": 61.0,
     "longestWinStreak": 5,
     "currentStreak": 0,
@@ -94,9 +94,9 @@
       "color": "#769656"
     },
     {
-      "name": "Scandinavian Defense",
-      "games": 5,
-      "wins": 3,
+      "name": "Zukertort Opening: Tennison Gambit",
+      "games": 4,
+      "wins": 2,
       "draws": 0,
       "losses": 2,
       "color": "#c9a227"
@@ -110,11 +110,11 @@
       "color": "#4a90d9"
     },
     {
-      "name": "Zukertort Opening: Tennison Gambit",
-      "games": 3,
-      "wins": 1,
+      "name": "Scandinavian Defense",
+      "games": 4,
+      "wins": 3,
       "draws": 0,
-      "losses": 2,
+      "losses": 1,
       "color": "#d94a4a"
     },
     {

@@ -1,5 +1,20 @@
 [
   {
+    "id": "HI2WrcfU",
+    "white": "GPboulder",
+    "black": "clifford10",
+    "result": "0-1",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Zukertort Opening: Tennison Gambit",
+    "date": "2026-12-19",
+    "moves": 17,
+    "pgn": "1. e4 d5 2. Nf3 dxe4 3. Ng5 e6 4. Nxe4 Qd5 5. f3 e5 6. Nbc3 Qd4 7. d3 Bf5 8. Bg5 Bxe4 9. fxe4 h6 10. Bd2 Bc5 11. Be2 Qf2# 0-1"
+  },
+  {
     "id": "7kB0i796",
     "white": "Duraiattakathi",
     "black": "clifford10",
@@ -283,20 +298,5 @@
     "date": "2026-10-30",
     "moves": 12,
     "pgn": "1. c4 d5 2. cxd5 Qxd5 3. Nc3 Qc6 4. d4 Be6 5. e4 Bc4 6. d5 Qg6 7. Bxc4 Qxe4+ 8. Nxe4 1-0"
-  },
-  {
-    "id": "47z3jp5v",
-    "white": "clifford10",
-    "black": "kragravat",
-    "result": "0-1",
-    "timeControl": "Rapid",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Center Game: Normal Variation",
-    "date": "2026-10-30",
-    "moves": 42,
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qd1 a6 5. Nc3 h6 6. h4 Bc5 7. Nf3 d6 8. Qe2 Nf6 9. Be3 Bxe3 10. Qxe3 O-O 11. O-O-O b5 12. Kb1 b4 13. Nd5 Nxd5 14. exd5 Ne7 15. Qd4 a5 16. Bd3 Bb7 17. Qe4 Ng6 18. h5 Qf6 19. hxg6 fxg6 20. Rh4 Rae8 21. Qc4 Kh7 22. Qxc7 Bxd5 23. Qxa5 Bxf3 24. Bxg6+ Kxg6 25. Qh5+ Bxh5 26. Rxb4 Bxd1 27. Rg4+ Kh7 28. f3 Bxf3 0-1"
   }
 ]
