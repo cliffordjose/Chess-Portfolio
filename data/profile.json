@@ -10,17 +10,17 @@
   "chessdotcom": "",
   "ratings": {
     "rapid": 1451,
-    "blitz": 1099,
+    "blitz": 1098,
     "bullet": 960,
     "classical": 1429
   },
   "stats": {
-    "gamesPlayed": 1256,
-    "wins": 580,
-    "losses": 626,
+    "gamesPlayed": 1258,
+    "wins": 581,
+    "losses": 627,
     "draws": 50,
     "winRate": 46.2,
-    "avgAccuracy": 61.0,
+    "avgAccuracy": 64.7,
     "longestWinStreak": 5,
     "currentStreak": 0,
     "bestRating": 1451,
@@ -86,9 +86,9 @@
   ],
   "openings": [
     {
-      "name": "Scandinavian Defense: Mieses-Kotroc Variation",
-      "games": 5,
-      "wins": 1,
+      "name": "Center Game: Normal Variation",
+      "games": 6,
+      "wins": 2,
       "draws": 0,
       "losses": 4,
       "color": "#769656"
@@ -102,11 +102,11 @@
       "color": "#c9a227"
     },
     {
-      "name": "Center Game: Normal Variation",
+      "name": "Scandinavian Defense: Mieses-Kotroc Variation",
       "games": 4,
-      "wins": 1,
+      "wins": 0,
       "draws": 0,
-      "losses": 3,
+      "losses": 4,
       "color": "#4a90d9"
     },
     {
