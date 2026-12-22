@@ -1,5 +1,50 @@
 [
   {
+    "id": "Jdr5x3A6",
+    "white": "Ariangonde",
+    "black": "clifford10",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 48,
+      "black": 46
+    },
+    "opening": "Blackmar-Diemer Gambit: Zeller Defense",
+    "date": "2026-12-21",
+    "moves": 43,
+    "pgn": "1. d4 d5 2. e4 dxe4 3. Nc3 Bf5 4. g3 e6 5. Bg2 Bb4 6. f3 Bxc3+ 7. bxc3 Qd5 8. Qe2 Qa5 9. fxe4 Qxc3+ 10. Bd2 Qxa1+ 11. Kf2 Qxd4+ 12. Be3 Qb2 13. exf5 Qxa2 14. fxe6 Qxe6 15. Nf3 Nf6 16. Nd4 Qe5 17. Re1 O-O 18. c3 c5 19. Bxb7 cxd4 20. Bxa8 dxe3+ 21. Qxe3 Qf5+ 22. Kg2 Qc2+ 23. Re2 Ng4 24. Qf3 Ne5 25. Be4 Qd1 26. Bc2 Qd6 27. Qh5 Qc6+ 28. Be4 Qxc3 29. Qxh7# 1-0"
+  },
+  {
+    "id": "TmIxR9K5",
+    "white": "clifford10",
+    "black": "Imfactle",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Duras Gambit",
+    "date": "2026-12-21",
+    "moves": 39,
+    "pgn": "1. e4 f5 2. exf5 d5 3. Qf3 Nf6 4. Nc3 Qd7 5. Bb5 c6 6. Ba4 b5 7. Bb3 Na6 8. Nxd5 cxd5 9. Ne2 Nb4 10. Nf4 Qxf5 11. a3 Nxc2+ 12. Bxc2 Qxc2 13. Nxd5 Nxd5 14. Qxd5 e6 15. Qxb5+ Bd7 16. Qb7 Rc8 17. O-O Bc5 18. b4 Bd6 19. d4 Qg6 20. Be3 O-O 21. Qxd7 Bxh2+ 22. Kxh2 Qh5+ 23. Kg1 Rc2 24. Qxe6+ Kh8 25. Qd6 Rf5 26. Qd8+ 1-0"
+  },
+  {
+    "id": "C0ejevU9",
+    "white": "Wagueta",
+    "black": "clifford10",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Scandinavian Defense: Mieses-Kotroc Variation",
+    "date": "2026-12-21",
+    "moves": 22,
+    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qe6+ 4. Be2 Qc6 5. Bb5 Bd7 6. Bxc6 Bxc6 7. Nf3 Bxf3 8. Qxf3 Nc6 9. Nb5 O-O-O 10. Qxf7 Nh6 11. Qb3 Nd4 12. Nxd4 Rxd4 13. O-O e6 14. Qxe6+ Kb8 15. Qe8+ 1-0"
+  },
+  {
     "id": "o9WKgAYs",
     "white": "clifford10",
     "black": "Fleshpiston",
@@ -253,50 +298,5 @@
     "date": "2026-11-30",
     "moves": 73,
     "pgn": "1. e4 d5 2. Nf3 dxe4 3. Ng5 Qd5 4. d3 exd3 5. Nc3 Qe5+ 6. Nge4 Bf5 7. Bxd3 Bxe4 8. Bxe4 e6 9. O-O Bb4 10. Bxb7 Bxc3 11. bxc3 Qxc3 12. Bd2 Qb2 13. Bxa8 c6 14. c3 Nf6 15. Qe2 O-O 16. Rfb1 Qc2 17. Rc1 Qe4 18. Qxe4 Nxe4 19. Be3 f5 20. Rd1 Nxc3 21. Rd6 Ne2+ 22. Kf1 Nc3 23. Bxc6 Nxc6 24. Rxc6 Ne4 25. Rxe6 Rd8 26. f3 Nc3 27. Bxa7 g6 28. Bb6 Rd2 29. Ba5 Rd3 30. Bxc3 Rxc3 31. Re7 Rc2 32. Rb1 Rc8 33. Rc7 Rxc7 34. Rb8+ Kg7 35. a4 Rc1+ 36. Kf2 Rc2+ 37. Kg3 Ra2 38. Ra8 Kh6 39. Kf4 g5+ 40. Kxf5 Rxg2 41. Ra6+ Kh5 42. h3 Rg3 43. a5 Rxf3+ 44. Ke6 Rxh3 45. Rd6 Ra3 46. a6 g4 47. Rd5+ Kh4 48. Rf5 Rxa6+ 49. Ke5 1-0"
-  },
-  {
-    "id": "JLfcG41L",
-    "white": "clifford10",
-    "black": "omerss3",
-    "result": "0-1",
-    "timeControl": "Bullet",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Van't Kruijs Opening",
-    "date": "2026-11-20",
-    "moves": 24,
-    "pgn": "1. e3 e6 2. d4 d5 3. Nc3 c5 4. Nf3 cxd4 5. Nxd4 Nf6 6. Bb5+ Bd7 7. Qd3 a6 8. Bxd7+ Nbxd7 9. e4 Bb4 10. f3 dxe4 11. fxe4 Bxc3+ 12. Qxc3 Nxe4 13. Qe3 Nef6 14. Nf5 Qa5+ 15. c3 Qxf5 16. Qb6 Nxb6 0-1"
-  },
-  {
-    "id": "DzZhAUXJ",
-    "white": "moksreva",
-    "black": "clifford10",
-    "result": "1-0",
-    "timeControl": "Bullet",
-    "accuracy": {
-      "white": 41,
-      "black": 53
-    },
-    "opening": "Queen's Pawn Game",
-    "date": "2026-11-20",
-    "moves": 37,
-    "pgn": "1. d4 d5 2. e3 e6 3. Nc3 Nf6 4. Nf3 Nc6 5. Bb5 Bd7 6. Bxc6 Bxc6 7. Bd2 Bb4 8. O-O a5 9. a3 Bxc3 10. Bxc3 Qd7 11. b4 axb4 12. Bxb4 Bb5 13. Re1 Ba4 14. Ne5 Qb5 15. Qd3 Qxd3 16. Nxd3 Bxc2 17. Nc5 b6 18. Nb7 Rb8 19. Rac1 Ba4 20. Nc5 bxc5 21. Bxc5 Rb3 22. Rb1 Rxb1 23. Rxb1 Bc2 24. Rb8+ Kd7 25. a4 1-0"
-  },
-  {
-    "id": "4LHHd2RY",
-    "white": "clifford10",
-    "black": "aestas49",
-    "result": "0-1",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "French Defense: Normal Variation",
-    "date": "2026-11-20",
-    "moves": 20,
-    "pgn": "1. e4 e6 2. d4 Qh4 3. g3 Qxe4+ 4. Ne2 Qxh1 5. Qd3 Qxh2 6. Bf4 Qh5 7. Bxc7 Nc6 8. g4 Qxg4 9. Qh3 Qe4 10. Bg2 Qxc2 11. Qh4 Qxb2 12. Qd8+ Nxd8 13. Bxd8 Kxd8 0-1"
   }
 ]
