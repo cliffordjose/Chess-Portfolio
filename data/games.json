@@ -1,5 +1,125 @@
 [
   {
+    "id": "nKhjrcDD",
+    "white": "amrelsen",
+    "black": "clifford10",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Scandinavian Defense: Mieses-Kotroc Variation",
+    "date": "2026-12-25",
+    "moves": 30,
+    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qe6+ 4. Be2 Qf6 5. Nf3 Qc6 6. d4 Nf6 7. Bd2 Bg4 8. h3 Bxf3 9. Bxf3 Qe6+ 10. Be3 Nfd7 11. Bxb7 Qb6 12. Bxa8 Qxb2 13. Nd5 e6 14. Nxc7+ Kd8 15. Nxe6+ fxe6 16. Rb1 Qc3+ 17. Bd2 Qxd4 18. Rxb8+ Nxb8 19. Ba5+ Ke7 20. Qxd4 1-0"
+  },
+  {
+    "id": "Q3fMXjqk",
+    "white": "mozframe",
+    "black": "clifford10",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Queen's Gambit Declined: Albin Countergambit",
+    "date": "2026-12-25",
+    "moves": 13,
+    "pgn": "1. d4 d5 2. c4 e5 3. Nf3 dxc4 4. Nxe5 Qf6 5. Nxc4 Bb4+ 6. Nc3 Bxc3+ 7. bxc3 Qa6 8. e4 Qxc4 9. Bxc4 1-0"
+  },
+  {
+    "id": "RbGWpgCG",
+    "white": "clifford10",
+    "black": "Moneyman337",
+    "result": "1/2-1/2",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Nimzowitsch Defense: Kennedy Variation",
+    "date": "2026-12-25",
+    "moves": 54,
+    "pgn": "1. e4 e5 2. d4 Nc6 3. dxe5 Nxe5 4. Qd5 d6 5. Bf4 Nf6 6. Qb5+ c6 7. Qb3 h6 8. Bxe5 dxe5 9. Bc4 Be6 10. Bxe6 fxe6 11. Qxe6+ Be7 12. Nf3 Qa5+ 13. c3 Qb5 14. Nxe5 Qxb2 15. Qf7+ Kd8 16. O-O Qxa1 17. Nd2 Qxc3 18. Ndc4 Rf8 19. Qxg7 b5 20. Nxc6+ Kc7 21. N4e5 Nh5 22. Qxe7+ Kb6 23. Nd7+ Kxc6 24. Nxf8 Rxf8 25. Qxf8 Qc5 26. Qxh6+ Kc7 27. Qh7+ Kc6 28. g4 Nf4 29. Qh6+ Kc7 30. Qxf4+ Kb6 31. g5 Qf8 32. Qxf8 Ka5 33. g6 a6 34. g7 b4 35. g8=Q b3 36. Qxb3 1/2-1/2"
+  },
+  {
+    "id": "a4BpPGwv",
+    "white": "CosmosInt",
+    "black": "clifford10",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Scandinavian Defense: Mieses-Kotroc Variation",
+    "date": "2026-12-25",
+    "moves": 33,
+    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qe6+ 4. Be2 Qc6 5. Nf3 Bg4 6. O-O Bxf3 7. Bxf3 Qh6 8. Bxb7 e6 9. Bxa8 Bd6 10. g3 f5 11. Qf3 f4 12. d3 fxg3 13. Bxh6 gxh2+ 14. Kh1 Nxh6 15. Qh5+ Nf7 16. Ne4 Be5 17. c3 g6 18. Qh4 Rg8 19. Nf6+ Bxf6 20. Qxf6 Nd6 21. Qxe6+ Kd8 22. Qxg8+ Kd7 1-0"
+  },
+  {
+    "id": "phEGkHdQ",
+    "white": "clifford10",
+    "black": "joserbb",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Center Game: Normal Variation",
+    "date": "2026-12-25",
+    "moves": 11,
+    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qd1 Nf6 5. Nc3 Bb4 6. Bd2 Bxc3 7. Bxc3 Nxe4 1-0"
+  },
+  {
+    "id": "Nh841Fkd",
+    "white": "clifford10",
+    "black": "Zaull",
+    "result": "1-0",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Center Game: Normal Variation",
+    "date": "2026-12-25",
+    "moves": 12,
+    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qd1 Nf6 5. Nc3 Bc5 6. Nf3 Ng4 7. Be3 Kf8 8. Bxc5+ 1-0"
+  },
+  {
+    "id": "9Q6OzQaE",
+    "white": "SiegfriedEisen",
+    "black": "clifford10",
+    "result": "0-1",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Zukertort Opening: Tennison Gambit",
+    "date": "2026-12-25",
+    "moves": 56,
+    "pgn": "1. e4 d5 2. Nf3 dxe4 3. Ng1 Qd5 4. Nc3 Qd4 5. d3 exd3 6. cxd3 Nf6 7. Nf3 Qd6 8. Nb5 Qc6 9. Nbd4 Qd5 10. Nb5 Qc6 11. d4 Bg4 12. Be2 Bxf3 13. Bxf3 Qxb5 14. Be2 Qb4+ 15. Bd2 Qxd4 16. O-O Qxb2 17. Re1 Ne4 18. Rb1 Qxa2 19. Rxb7 Nxd2 20. Bb5+ c6 21. Rexe7+ Bxe7 22. Rxe7+ Kxe7 23. Qe2+ Qe6 24. Qxd2 cxb5 25. Qb4+ Kf6 26. Qc3+ Ke7 27. Qb4+ Ke8 28. Qxb5+ Ke7 29. Qb4+ Kf6 30. Qc3+ Ke7 31. Qb4+ Kd8 32. Qa5+ Qb6 33. Qd5+ Kc8 34. Qf5+ Qe6 35. Qc5+ Nc6 36. Qc1 Rb8 37. Qf4 Qe1# 0-1"
+  },
+  {
+    "id": "sPwdnHmx",
+    "white": "clifford10",
+    "black": "Tsad83",
+    "result": "0-1",
+    "timeControl": "Blitz",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Center Game: Normal Variation",
+    "date": "2026-12-24",
+    "moves": 56,
+    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qd3 Ne5 5. Qd4 f6 6. Bf4 Bd6 7. Nc3 a6 8. Nf3 Nxf3+ 9. gxf3 Bxf4 10. e5 Bxe5 11. Qg4 g6 12. f4 d6 13. Qf3 Bxc3+ 14. Qxc3 h5 15. Qe3+ Ne7 16. Qd4 O-O 17. Qd3 Bf5 18. Qb3+ Kg7 19. Qxb7 Rb8 20. Qf3 Bg4 21. Qa3 Nd5 22. Bxa6 Nxf4 23. O-O Nh3+ 24. Kh1 Qe7 25. f3 Bf5 26. Bd3 Bxd3 27. Qxd3 Rxb2 28. a4 Nf4 29. Qc3 Qe5 30. Qxc7+ Rf7 31. Qc4 d5 32. a5 dxc4 33. a6 Rxc2 34. a7 Rxa7 35. Rxa7+ Kh6 36. h3 Qe2 37. Rfa1 Qg2# 0-1"
+  },
+  {
     "id": "Jdr5x3A6",
     "white": "Ariangonde",
     "black": "clifford10",
@@ -178,125 +298,5 @@
     "date": "2026-12-12",
     "moves": 29,
     "pgn": "1. e4 e6 2. d4 Qh4 3. g3 Qxe4+ 4. Ne2 Qxh1 5. Qd3 Qxh2 6. Bf4 Nc6 7. Bxc7 Nb4 8. Qc3 a5 9. Bxa5 Nd5 10. Qc4 Rxa5 11. Qxc8+ Ke7 12. Qxb7 Qh6 13. c4 Ngf6 14. cxd5 Nxd5 15. Nf4 Nxf4 16. Qb4+ Kf6 17. Qxa5 Nd5 18. Nd2 Bb4 19. Qb5 Qxd2# 0-1"
-  },
-  {
-    "id": "y2QmxKAh",
-    "white": "mihonik",
-    "black": "clifford10",
-    "result": "0-1",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Zukertort Opening: Tennison Gambit",
-    "date": "2026-12-11",
-    "moves": 39,
-    "pgn": "1. e4 d5 2. Nf3 dxe4 3. Nh4 Nf6 4. d3 exd3 5. Bxd3 Qd4 6. Be3 Qxh4 7. Nc3 Bg4 8. Be2 Bxe2 9. Qxe2 Qb4 10. O-O-O Nc6 11. Nd5 Nxd5 12. Rxd5 e6 13. Rd4 Qa5 14. Bd2 Nxd4 15. Qg4 Qxa2 16. Kd1 Qa1+ 17. Bc1 Qb1 18. Qxd4 c5 19. Qa4+ Ke7 20. Qb5 Rd8+ 21. Ke2 Qxc2+ 22. Kf3 Rd3+ 23. Kg4 Qe2+ 24. f3 Qxg2+ 25. Kf4 Qxf3+ 26. Ke5 f6# 0-1"
-  },
-  {
-    "id": "ujljMYec",
-    "white": "clifford10",
-    "black": "leleuu123",
-    "result": "1-0",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Scandinavian Defense: Gubinsky-Melts Defense",
-    "date": "2026-12-05",
-    "moves": 42,
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 e5 5. Nf3 e4 6. Nxe4 Qe6 7. Be2 f5 8. Nc5 Bxc5 9. dxc5 b6 10. Ng5 Qg6 11. cxb6 axb6 12. Bf4 c5 13. Bf3 Ra4 14. b3 Rxf4 15. Qe2+ Ne7 16. Qb5+ Nbc6 17. Bxc6+ Nxc6 18. g3 Qxg5 19. gxf4 Qxf4 20. Qxc6+ Bd7 21. Qa8+ Ke7 22. Qxh8 Qe4+ 23. Kf1 Qxh1+ 24. Ke2 Qxa1 25. Qxg7+ Kd6 26. Qxa1 f4 27. Qf6+ Be6 28. Qxf4+ Kc6 1-0"
-  },
-  {
-    "id": "uA5eSP5j",
-    "white": "clifford10",
-    "black": "farmerscott",
-    "result": "1-0",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Rat Defense: Antal Defense",
-    "date": "2026-12-05",
-    "moves": 9,
-    "pgn": "1. e4 d6 2. d4 Nd7 3. Nc3 Ngf6 4. e5 dxe5 5. dxe5 Nxe5 6. Qxd8+ 1-0"
-  },
-  {
-    "id": "9oXjoB3V",
-    "white": "yusufylmzz",
-    "black": "clifford10",
-    "result": "1-0",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Englund Gambit: Hartlaub-Charlick Gambit",
-    "date": "2026-12-05",
-    "moves": 21,
-    "pgn": "1. d4 e5 2. dxe5 d6 3. Nf3 dxe5 4. Nbd2 Qd5 5. g3 e4 6. Nh4 e3 7. Bg2 Qa5 8. fxe3 Qc5 9. O-O Qxe3+ 10. Kh1 Bg4 11. Nf5 Bxf5 12. Rxf5 Qf2 13. Rxf2 Be7 14. Bxb7 1-0"
-  },
-  {
-    "id": "M185rFa9",
-    "white": "DannyDanger79",
-    "black": "clifford10",
-    "result": "1-0",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Scandinavian Defense: Mieses-Kotroc Variation",
-    "date": "2026-12-01",
-    "moves": 43,
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qe5+ 4. Nge2 Bg4 5. d4 Qd6 6. Be3 Qc6 7. Qd3 Bxe2 8. Bxe2 Qxg2 9. O-O-O e6 10. d5 Bb4 11. dxe6 Bxc3 12. Qxc3 fxe6 13. Qxc7 Na6 14. Bb5+ Kf8 15. Qd6+ Ne7 16. Qxe6 Qf3 17. Rhe1 Nc7 18. Qd7 Nxb5 19. Qxb5 Rb8 20. Bc5 Qf4+ 21. Kb1 Kf7 22. Rxe7+ Kg6 23. Re6+ Kh5 24. Be3+ Qg5 25. Bxg5 Kg4 26. Qc4+ Kh3 27. Re3+ Kg2 28. Qg4+ Kxf2 29. Qe2# 1-0"
-  },
-  {
-    "id": "vRWmiODj",
-    "white": "clifford10",
-    "black": "conghung412",
-    "result": "0-1",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Center Game: Normal Variation",
-    "date": "2026-12-01",
-    "moves": 27,
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qd1 d6 5. Nc3 Be7 6. Nf3 Nf6 7. Qe2 Bg4 8. Be3 O-O 9. Qd2 h6 10. h3 Bxf3 11. gxf3 Re8 12. Bxh6 gxh6 13. Qxh6 Bf8 14. Qg5+ Bg7 15. Bc4 Nd4 16. Qe3 Nxc2+ 17. Kd2 Nxe3 18. Kxe3 0-1"
-  },
-  {
-    "id": "SnQWXLLC",
-    "white": "clifford10",
-    "black": "Miguelohi79",
-    "result": "0-1",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Sicilian Defense: Smith-Morra Gambit",
-    "date": "2026-11-30",
-    "moves": 26,
-    "pgn": "1. e4 c5 2. d4 cxd4 3. Qxd4 Nc6 4. Qc3 d6 5. Bb5 Bd7 6. Bxc6 Bxc6 7. Be3 Rc8 8. Qa3 Nf6 9. Qxa7 g6 10. Bb6 Qd7 11. Nc3 Bg7 12. f3 O-O 13. Nge2 Ra8 14. Qxa8 Rxa8 15. Nd5 Bxd5 16. exd5 Nxd5 17. Bd4 Rc8 0-1"
-  },
-  {
-    "id": "4Df7Zkta",
-    "white": "m1foo",
-    "black": "clifford10",
-    "result": "1-0",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Zukertort Opening: Tennison Gambit",
-    "date": "2026-11-30",
-    "moves": 73,
-    "pgn": "1. e4 d5 2. Nf3 dxe4 3. Ng5 Qd5 4. d3 exd3 5. Nc3 Qe5+ 6. Nge4 Bf5 7. Bxd3 Bxe4 8. Bxe4 e6 9. O-O Bb4 10. Bxb7 Bxc3 11. bxc3 Qxc3 12. Bd2 Qb2 13. Bxa8 c6 14. c3 Nf6 15. Qe2 O-O 16. Rfb1 Qc2 17. Rc1 Qe4 18. Qxe4 Nxe4 19. Be3 f5 20. Rd1 Nxc3 21. Rd6 Ne2+ 22. Kf1 Nc3 23. Bxc6 Nxc6 24. Rxc6 Ne4 25. Rxe6 Rd8 26. f3 Nc3 27. Bxa7 g6 28. Bb6 Rd2 29. Ba5 Rd3 30. Bxc3 Rxc3 31. Re7 Rc2 32. Rb1 Rc8 33. Rc7 Rxc7 34. Rb8+ Kg7 35. a4 Rc1+ 36. Kf2 Rc2+ 37. Kg3 Ra2 38. Ra8 Kh6 39. Kf4 g5+ 40. Kxf5 Rxg2 41. Ra6+ Kh5 42. h3 Rg3 43. a5 Rxf3+ 44. Ke6 Rxh3 45. Rd6 Ra3 46. a6 g4 47. Rd5+ Kh4 48. Rf5 Rxa6+ 49. Ke5 1-0"
   }
 ]
