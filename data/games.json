@@ -1,5 +1,65 @@
 [
   {
+    "id": "WdI5pNXs",
+    "white": "zbyszek1706",
+    "black": "clifford10",
+    "result": "1-0",
+    "timeControl": "Bullet",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Scandinavian Defense: Mieses-Kotroc Variation",
+    "date": "2026-12-29",
+    "moves": 55,
+    "pgn": "1. e4 d5 2. exd5 Qxd5 3. f3 Qe5+ 4. Qe2 Qc5 5. d3 Qb4+ 6. c3 Qa5 7. b4 Qf5 8. g4 Qd5 9. c4 Qd4 10. Bb2 Qb6 11. a3 a5 12. c5 Qc6 13. Bg2 axb4 14. f4 Qxc5 15. d4 Qd6 16. axb4 Rxa1 17. Bxa1 Qxb4+ 18. Bc3 Qxb1+ 19. Kf2 Bxg4 20. Nf3 Qf5 21. h3 Bxf3 22. Qxf3 Qc2+ 23. Kg3 Qg6+ 24. Kf2 e6 25. Qxb7 Nd7 26. Qc8+ Ke7 27. Bb4+ Kf6 28. Qxd7 Qc2+ 29. Kg3 Qd3+ 30. Bf3 Qg6+ 31. Bg4 Bxb4 32. Rf1 Qd3+ 33. Kh4 Qxf1 34. Qxc7 Qxf4 35. Qxf4+ Kg6 36. Qe5 Nf6 37. Qg5# 1-0"
+  },
+  {
+    "id": "f1qywYWH",
+    "white": "alreadylosing",
+    "black": "clifford10",
+    "result": "1-0",
+    "timeControl": "Bullet",
+    "accuracy": {
+      "white": 56,
+      "black": 48
+    },
+    "opening": "English Opening: Anglo-Scandinavian Defense, Malvinas Variation",
+    "date": "2026-12-29",
+    "moves": 31,
+    "pgn": "1. c4 d5 2. cxd5 Qxd5 3. Nc3 Qa5 4. e4 Nf6 5. d4 Nxe4 6. Qc2 Qf5 7. f3 g6 8. fxe4 Qg4 9. Nf3 Bg7 10. g3 Qxf3 11. Qg2 Qg4 12. Be3 Nc6 13. Be2 Qe6 14. d5 Qd6 15. dxc6 Bxc3+ 16. bxc3 Qxc6 17. Bd4 Qa4 18. Bxh8 Qc2 19. O-O f6 20. e5 Qxc3 21. exf6 1-0"
+  },
+  {
+    "id": "dVO57i0j",
+    "white": "clifford10",
+    "black": "Sasikingg",
+    "result": "0-1",
+    "timeControl": "Bullet",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Queen's Gambit Declined: Marshall Defense",
+    "date": "2026-12-29",
+    "moves": 38,
+    "pgn": "1. d4 d5 2. c4 Nf6 3. Na3 dxc4 4. Nxc4 Nc6 5. Bg5 Nxd4 6. Bxf6 exf6 7. Nf3 Bc5 8. Nxd4 Bxd4 9. Rb1 Bf5 10. Rc1 Qd5 11. Ne3 Qa5+ 12. Qd2 Qb6 13. Nxf5 Bxf2+ 14. Kd1 Rd8 15. Nxg7+ Ke7 16. Nf5+ Ke6 17. Ng7+ Ke7 18. Nf5+ Ke6 19. Ng7+ Ke5 20. Qxd8 Rxd8+ 21. Kc2 Qc6+ 22. Kb1 Qd6 23. e3 Bxe3 24. Bb5 Qd3+ 25. Ka1 Qxb5 0-1"
+  },
+  {
+    "id": "wlQVtDvK",
+    "white": "clifford10",
+    "black": "Zeez236",
+    "result": "0-1",
+    "timeControl": "Bullet",
+    "accuracy": {
+      "white": 0,
+      "black": 0
+    },
+    "opening": "Pirc Defense: Kholmov System",
+    "date": "2026-12-28",
+    "moves": 63,
+    "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Bc4 Bg7 5. e5 dxe5 6. dxe5 Qxd1+ 7. Nxd1 Ng4 8. h3 Nxe5 9. Bf4 Nxc4 10. Bxc7 Na6 11. Bg3 Nxb2 12. Nxb2 Bxb2 13. Rb1 Bc3+ 14. Kd1 Be6 15. a3 O-O-O+ 16. Ke2 Bc4+ 17. Ke3 Bd4+ 18. Kf3 Bd5+ 19. Ke2 Bc4+ 20. Kf3 Nc5 21. Ne2 Bxe2+ 22. Kxe2 e5 23. Bh4 Rde8 24. Rb5 a6 25. Rbb1 Ne4 26. f3 Nc3+ 27. Kd3 Nxb1 28. Rxb1 Rd8 29. Re1 Bf2+ 30. Ke2 Bxh4 31. Rc1 Bg5 32. Rb1 Rd2+ 33. Kf1 Rxc2 34. a4 Rc1+ 35. Rxc1+ Bxc1 36. Kf2 Rd8 37. Kg3 Rd4 38. Kf2 Rxa4 39. g4 Rd4 40. Ke2 a5 41. Kf2 Bf4 42. Ke2 a4 0-1"
+  },
+  {
     "id": "nKhjrcDD",
     "white": "amrelsen",
     "black": "clifford10",
@@ -238,65 +298,5 @@
     "date": "2026-12-13",
     "moves": 95,
     "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qd1 d6 5. Nc3 f5 6. Nf3 fxe4 7. Nxe4 Nf6 8. Bg5 Be7 9. Bb5 Nxe4 10. Bxe7 Qxe7 11. Bxc6+ bxc6 12. Qe2 O-O 13. Nd4 c5 14. Nc6 Qe6 15. O-O-O Bb7 16. Na5 Bd5 17. f3 Nf6 18. Qxe6+ Bxe6 19. Nc6 Bxa2 20. b4 c4 21. Ne7+ Kh8 22. Nd5 Nxd5 23. Rxd5 c3 24. Ra5 Be6 25. Re1 Rfe8 26. b5 Bc4 27. Rxe8+ Rxe8 28. Kb1 h6 29. g4 Re5 30. Ra4 Bxb5 31. Rf4 Bf1 32. Rf8+ Kh7 33. Rf7 Bc4 34. Rxc7 Bd5 35. f4 Re4 36. Rxa7 Rxf4 37. Ra5 Bf3 38. g5 h5 39. Ra6 Rd4 40. Ka2 Rd2 41. Kb3 Be4 42. Kxc3 Rxc2+ 43. Kd4 Bg6 44. Rxd6 Rxh2 45. Ke5 Rg2 46. Kf4 Rf2+ 47. Ke5 Rf5+ 48. Ke6 Rxg5 49. Ke7 h4 50. Rd3 Rh5 51. Rh3 Bf5 52. Kf7 Bxh3 53. Ke7 Bf1 54. Ke6 h3 55. Kf7 h2 56. Ke6 h1=Q 57. Kf7 Qf3+ 58. Ke6 Rh4 59. Ke5 Re4+ 60. Kd5 Qd3+ 61. Kc5 Rc4+ 62. Kb5 Qb3+ 63. Ka5 Ra4# 0-1"
-  },
-  {
-    "id": "2XkppEyk",
-    "white": "bobaguard",
-    "black": "clifford10",
-    "result": "0-1",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Queen's Pawn Game: London System, with e6",
-    "date": "2026-12-13",
-    "moves": 57,
-    "pgn": "1. d4 d5 2. Bf4 e6 3. Nf3 Nf6 4. e3 Nc6 5. Nbd2 Bd6 6. c3 Bxf4 7. exf4 Qd6 8. Ne5 Nxe5 9. fxe5 Qb6 10. Rb1 Qa5 11. a3 Bd7 12. Bd3 Ba4 13. Qf3 Nd7 14. O-O O-O 15. b4 Qb6 16. Qh3 g6 17. Nf3 Bb5 18. Ng5 h5 19. g4 Bxd3 20. gxh5 Bf5 21. h6 Bxh3 22. h7+ Kh8 23. Nxh3 Kxh7 24. Ng5+ Kg7 25. h4 Qc6 26. Kg2 Qxc3 27. Rh1 Qxd4 28. f4 Qxf4 29. Nh3 Qe4+ 30. Kg3 f6 31. Ng5 Qxe5+ 32. Kg4 fxg5 33. hxg5 Qf4+ 34. Kh3 Qxg5 35. Rhg1 Rf3+ 36. Kh2 Qh4+ 37. Kg2 Qf2+ 38. Kh1 Rh3# 0-1"
-  },
-  {
-    "id": "82UMSivK",
-    "white": "clifford10",
-    "black": "cosmorohit",
-    "result": "1-0",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Nimzowitsch Defense: Kennedy Variation",
-    "date": "2026-12-13",
-    "moves": 78,
-    "pgn": "1. e4 e5 2. d4 Nc6 3. dxe5 Nxe5 4. Qd4 d6 5. Bf4 f6 6. Bxe5 dxe5 7. Qxd8+ Kxd8 8. Nc3 Be6 9. Nf3 Bb4 10. a3 Bxc3+ 11. bxc3 b6 12. Rb1 Kc8 13. Rb5 Kb7 14. c4 Ne7 15. c5 Bd7 16. Rb2 Ba4 17. Nd2 Nc6 18. Nc4 Nd4 19. cxb6 axb6 20. f4 Nxc2+ 21. Kd2 Rhd8+ 22. Kc3 Nd4 23. fxe5 fxe5 24. Nxe5 Nb5+ 25. Bxb5 Bxb5 26. Rxb5 Rxa3+ 27. Kc4 Re3 28. Nf7 Re8 29. Ng5 h6 30. Nf3 R8xe4+ 31. Kd5 Rf4 32. g3 Rf5+ 33. Kd4 Rxb5 34. Kxe3 Rb3+ 35. Kf4 Rb4+ 36. Kf5 Rb5+ 37. Kg6 Rg5+ 38. Kh7 b5 39. Rb1 Kb6 40. Re1 Rf5 41. Nd4 Rd5 42. Ne6 c5 43. Nxg7 b4 44. Re6+ Kb5 45. Re7 c4 46. Rb7+ Ka4 47. Ra7+ Kb3 48. Ne6 c3 49. Nc5+ Kc4 50. Rc7 Rxc5 51. Rf7 b3 52. Rf4+ 1-0"
-  },
-  {
-    "id": "hcvYPN7s",
-    "white": "Umulium",
-    "black": "clifford10",
-    "result": "0-1",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "Horwitz Defense",
-    "date": "2026-12-12",
-    "moves": 71,
-    "pgn": "1. d4 e6 2. Bf4 Bd6 3. Bg3 Bxg3 4. hxg3 Nf6 5. Rh4 d6 6. Rf4 e5 7. Rf3 Ng4 8. c3 Qd7 9. Nh3 Qb5 10. Qc2 Qa5 11. Ng5 exd4 12. Rxf7 dxc3 13. b4 Qxg5 14. Rxc7 Na6 15. Rxc3 Nxb4 16. Rxc8+ Kf7 17. Qc7+ Kg6 18. Rxh8 Rxh8 19. Qxd6+ Qf6 20. Qxb4 Qxa1 21. Qxg4+ Kf7 22. Qf4+ Ke8 23. Qe4+ Kf7 24. f4 Qxa2 25. e3 Re8 26. Bc4+ Kf8 27. Qf5+ Ke7 28. Bxa2 Kd8 29. Kf1 Rxe3 30. Qxh7 Rxg3 31. Qg8+ Kc7 32. Nd2 b5 33. Bb3 Kb6 34. Qe6+ Ka5 35. f5 a6 36. Qe1 Rg5 37. Ne4+ Kb6 38. Nxg5 a5 39. Ne6 b4 40. Nxg7 a4 41. f6 axb3 42. Qb1 Kb5 43. f7 Kc4 44. f8=Q b2 45. Qf4+ Kc3 46. Qe3+ Kc4 47. Qxb2 Kb5 0-1"
-  },
-  {
-    "id": "uL4hQt7N",
-    "white": "clifford10",
-    "black": "Mdesedas",
-    "result": "0-1",
-    "timeControl": "Blitz",
-    "accuracy": {
-      "white": 0,
-      "black": 0
-    },
-    "opening": "French Defense: Normal Variation",
-    "date": "2026-12-12",
-    "moves": 29,
-    "pgn": "1. e4 e6 2. d4 Qh4 3. g3 Qxe4+ 4. Ne2 Qxh1 5. Qd3 Qxh2 6. Bf4 Nc6 7. Bxc7 Nb4 8. Qc3 a5 9. Bxa5 Nd5 10. Qc4 Rxa5 11. Qxc8+ Ke7 12. Qxb7 Qh6 13. c4 Ngf6 14. cxd5 Nxd5 15. Nf4 Nxf4 16. Qb4+ Kf6 17. Qxa5 Nd5 18. Nd2 Bb4 19. Qb5 Qxd2# 0-1"
   }
 ]

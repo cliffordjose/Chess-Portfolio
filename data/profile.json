@@ -11,18 +11,18 @@
   "ratings": {
     "rapid": 1451,
     "blitz": 1090,
-    "bullet": 960,
+    "bullet": 886,
     "classical": 1429
   },
   "stats": {
-    "gamesPlayed": 1269,
+    "gamesPlayed": 1273,
     "wins": 585,
-    "losses": 633,
+    "losses": 637,
     "draws": 51,
-    "winRate": 46.1,
-    "avgAccuracy": 57.0,
+    "winRate": 46.0,
+    "avgAccuracy": 54.8,
     "longestWinStreak": 5,
-    "currentStreak": 0,
+    "currentStreak": 1,
     "bestRating": 1451,
     "titledPlayerBeaten": false
   },
@@ -95,18 +95,18 @@
     },
     {
       "name": "Scandinavian Defense: Mieses-Kotroc Variation",
-      "games": 5,
+      "games": 6,
       "wins": 0,
       "draws": 0,
-      "losses": 5,
+      "losses": 6,
       "color": "#c9a227"
     },
     {
       "name": "Zukertort Opening: Tennison Gambit",
-      "games": 5,
+      "games": 4,
       "wins": 3,
       "draws": 0,
-      "losses": 2,
+      "losses": 1,
       "color": "#4a90d9"
     },
     {
@@ -126,19 +126,19 @@
       "color": "#9b59b6"
     },
     {
-      "name": "Queen's Pawn Game",
-      "games": 2,
-      "wins": 0,
-      "draws": 0,
-      "losses": 2,
-      "color": "#e67e22"
-    },
-    {
       "name": "Scandinavian Defense",
       "games": 2,
       "wins": 2,
       "draws": 0,
       "losses": 0,
+      "color": "#e67e22"
+    },
+    {
+      "name": "English Opening: Anglo-Scandinavian Defense, Malvinas Variation",
+      "games": 1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
       "color": "#1abc9c"
     }
   ],
